@@ -93,13 +93,15 @@ func Plural(amount int, text ...string) string {
 	words := [...]string{"no", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve"}
 
 	var number string
-	if amount < len(words) {
+	if amount >= 0 && amount < len(words) {
 		number = words[amount]
 	} else {
 		number = strconv.Itoa(amount)
 	}
 
 	switch len(text) {
+	case 0:
+		return number
 	case 1:
 		if amount == 1 {
 			return fmt.Sprintf("%s %s", number, text[0])
