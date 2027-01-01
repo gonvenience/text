@@ -4,8 +4,8 @@ go 1.26.7
 
 require (
 	github.com/gonvenience/bunt v1.4.3
-	github.com/onsi/ginkgo/v2 v2.41.0
-	github.com/onsi/gomega v1.47.6
+	github.com/onsi/ginkgo/v2 v2.41.1
+	github.com/onsi/gomega v1.47.7
 )
 
 require (
