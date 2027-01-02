@@ -115,6 +115,9 @@ var _ = Describe("Generate random strings with fixed length", func() {
 
 			Expect(Plural(1, "basis", "bases")).To(BeEquivalentTo("one basis"))
 			Expect(Plural(2, "basis", "bases")).To(BeEquivalentTo("two bases"))
+			Expect(Plural(-1, "foobar")).To(BeEquivalentTo("-1 foobars"))
+			Expect(Plural(2)).To(BeEquivalentTo("two"))
+			Expect(Plural(1)).To(BeEquivalentTo("one"))
 		})
 	})
 
